@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff"/>
+      <stop offset="100%" style="stop-color:#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:rgba(255,255,255,0.2)"/>
+      <stop offset="100%" style="stop-color:rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="192" height="192" rx="40" fill="url(#bg)"/>
+  <rect width="192" height="96" rx="40" fill="url(#shine)"/>
+  <!-- Camera body -->
+  <rect x="36" y="62" width="120" height="84" rx="14" fill="rgba(255,255,255,0.15)" stroke="white" stroke-width="3"/>
+  <!-- Lens outer -->
+  <circle cx="96" cy="106" r="30" fill="rgba(0,0,0,0.3)" stroke="white" stroke-width="3"/>
+  <!-- Lens inner -->
+  <circle cx="96" cy="106" r="20" fill="rgba(255,255,255,0.2)" stroke="white" stroke-width="2"/>
+  <!-- Lens center -->
+  <circle cx="96" cy="106" r="10" fill="white" opacity="0.9"/>
+  <!-- Flash -->
+  <rect x="118" y="70" width="24" height="12" rx="4" fill="white" opacity="0.8"/>
+  <!-- Viewfinder -->
+  <rect x="44" y="70" width="30" height="18" rx="4" fill="white" opacity="0.4"/>
+  <!-- Corner brackets - scan indicator -->
+  <path d="M44 52 L44 42 L54 42" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M138 52 L138 42 L128 42" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>
